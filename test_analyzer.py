@@ -17,7 +17,7 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # 设置通义千问API Key
-DASHSCOPE_API_KEY = "sk-dd0c57b8c14f4c7c9c6fece27411ae60"
+DASHSCOPE_API_KEY = "sk-*********"
 os.environ['DASHSCOPE_API_KEY'] = DASHSCOPE_API_KEY
 dashscope.api_key = DASHSCOPE_API_KEY
 
